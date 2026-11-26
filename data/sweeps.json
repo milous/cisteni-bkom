@@ -5821,7 +5821,7 @@
             "sectionKey": "1c8056f8",
             "lat": 49.225133,
             "lon": 16.558537,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5835,7 +5835,7 @@
             "sectionKey": "26550c45",
             "lat": 49.224542,
             "lon": 16.558633,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5849,7 +5849,7 @@
             "sectionKey": "2b1a7449",
             "lat": 49.225787,
             "lon": 16.556069,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5863,7 +5863,7 @@
             "sectionKey": "086700f9",
             "lat": 49.227564,
             "lon": 16.549979,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5877,7 +5877,7 @@
             "sectionKey": "986ea577",
             "lat": 49.221453,
             "lon": 16.554491,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5891,7 +5891,7 @@
             "sectionKey": "6c006110",
             "lat": 49.223695,
             "lon": 16.549446,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5905,7 +5905,7 @@
             "sectionKey": "88ef2176",
             "lat": 49.225057,
             "lon": 16.553758,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5919,7 +5919,7 @@
             "sectionKey": "60f81888",
             "lat": 49.225057,
             "lon": 16.553758,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5933,7 +5933,7 @@
             "sectionKey": "e580c301",
             "lat": 49.224557,
             "lon": 16.549908,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5947,7 +5947,7 @@
             "sectionKey": "5fea1949",
             "lat": 49.224739,
             "lon": 16.549128,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5961,7 +5961,7 @@
             "sectionKey": "58b915f2",
             "lat": 49.222753,
             "lon": 16.547075,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5975,7 +5975,7 @@
             "sectionKey": "cab8475b",
             "lat": 49.226718,
             "lon": 16.554108,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -5989,7 +5989,7 @@
             "sectionKey": "6f5ddf45",
             "lat": 49.22378,
             "lon": 16.555873,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -6003,7 +6003,7 @@
             "sectionKey": "cc7390ac",
             "lat": 49.226917,
             "lon": 16.552521,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -6017,7 +6017,7 @@
             "sectionKey": "e06c1413",
             "lat": 49.220586,
             "lon": 16.554293,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -6031,7 +6031,7 @@
             "sectionKey": "e6eee525",
             "lat": 49.220586,
             "lon": 16.554293,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -29971,7 +29971,7 @@
             "sectionKey": "6b61fa00",
             "lat": 49.18941,
             "lon": 16.663008,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -29985,7 +29985,7 @@
             "sectionKey": "18eae6e2",
             "lat": 49.194169,
             "lon": 16.65213,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -29999,7 +29999,7 @@
             "sectionKey": "4e2ab0d3",
             "lat": 49.195107,
             "lon": 16.64637,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -30013,7 +30013,7 @@
             "sectionKey": "0f57939b",
             "lat": 49.197243,
             "lon": 16.645994,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -30027,8 +30027,78 @@
             "sectionKey": "92fc09e0",
             "lat": 49.203789,
             "lon": 16.637088,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
+        },
+        {
+            "id": "89174",
+            "name": "Jedovnická, úsek 3 z 3",
+            "from": "2026-11-25T23:00:00Z",
+            "to": "2026-11-26T05:00:00Z",
+            "sectionId": "334",
+            "sectionName": "Jedovnická, úsek 3 z 3",
+            "streetId": "2339",
+            "sectionKey": "6b61fa00",
+            "lat": 49.18941,
+            "lon": 16.663008,
+            "status": "planned",
+            "sequence": 0
+        },
+        {
+            "id": "89175",
+            "name": "Bělohorská, úsek 2 z 2",
+            "from": "2026-11-25T23:00:00Z",
+            "to": "2026-11-26T05:00:00Z",
+            "sectionId": "342",
+            "sectionName": "Bělohorská, úsek 2 z 2",
+            "streetId": "1919",
+            "sectionKey": "18eae6e2",
+            "lat": 49.194169,
+            "lon": 16.65213,
+            "status": "planned",
+            "sequence": 0
+        },
+        {
+            "id": "89176",
+            "name": "Otakara Ševčíka, úsek 3 z 4",
+            "from": "2026-11-25T23:00:00Z",
+            "to": "2026-11-26T05:00:00Z",
+            "sectionId": "3924",
+            "sectionName": "Otakara Ševčíka, úsek 3 z 4",
+            "streetId": "2860",
+            "sectionKey": "4e2ab0d3",
+            "lat": 49.195107,
+            "lon": 16.64637,
+            "status": "planned",
+            "sequence": 0
+        },
+        {
+            "id": "89177",
+            "name": "Gajdošova, úsek 6 z 7",
+            "from": "2026-11-25T23:00:00Z",
+            "to": "2026-11-26T05:00:00Z",
+            "sectionId": "5454",
+            "sectionName": "Gajdošova, úsek 6 z 7",
+            "streetId": "2176",
+            "sectionKey": "0f57939b",
+            "lat": 49.197243,
+            "lon": 16.645994,
+            "status": "planned",
+            "sequence": 0
+        },
+        {
+            "id": "89178",
+            "name": "Lazaretní, úsek 5 z 6",
+            "from": "2026-11-25T23:00:00Z",
+            "to": "2026-11-26T05:00:00Z",
+            "sectionId": "5455",
+            "sectionName": "Lazaretní, úsek 5 z 6",
+            "streetId": "2583",
+            "sectionKey": "92fc09e0",
+            "lat": 49.203789,
+            "lon": 16.637088,
+            "status": "planned",
+            "sequence": 0
         },
         {
             "id": "89183",
@@ -42017,7 +42087,7 @@
             "sectionKey": "2564eeef",
             "lat": 49.197939,
             "lon": 16.569988,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -42031,7 +42101,7 @@
             "sectionKey": "6376890e",
             "lat": 49.196163,
             "lon": 16.571935,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -42045,7 +42115,7 @@
             "sectionKey": "0c64c8c0",
             "lat": 49.197939,
             "lon": 16.569988,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -42059,7 +42129,7 @@
             "sectionKey": "452c517b",
             "lat": 49.197573,
             "lon": 16.569085,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -42073,7 +42143,7 @@
             "sectionKey": "f8b85d0c",
             "lat": 49.194594,
             "lon": 16.580595,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -42087,7 +42157,7 @@
             "sectionKey": "6ca27fec",
             "lat": 49.194068,
             "lon": 16.577135,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -42101,7 +42171,7 @@
             "sectionKey": "61c15213",
             "lat": 49.194904,
             "lon": 16.572269,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -42115,7 +42185,7 @@
             "sectionKey": "2d84310b",
             "lat": 49.194413,
             "lon": 16.581108,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -47296,7 +47366,7 @@
             "sectionKey": "b3025e45",
             "lat": 49.223299,
             "lon": 16.595322,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
@@ -47310,7 +47380,7 @@
             "sectionKey": "26252a69",
             "lat": 49.216794,
             "lon": 16.598792,
-            "status": "planned",
+            "status": "done",
             "sequence": 1
         },
         {
