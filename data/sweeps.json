@@ -46487,21 +46487,6 @@
             "sequence": 1
         },
         {
-            "id": "91813",
-            "name": "Veletržní-levá strana",
-            "from": "2026-11-02T07:00:00Z",
-            "to": "2026-11-02T13:30:00Z",
-            "sectionId": "5191",
-            "sectionName": "Veletržní-levá strana",
-            "streetId": "5301",
-            "sectionKey": "b2f88940",
-            "lat": 49.18869037206928,
-            "lon": 16.58786248530041,
-            "status": "cancelled",
-            "sequence": 1,
-            "cancelledAt": "2026-10-30T12:10:14Z"
-        },
-        {
             "id": "91814",
             "name": "Pšeník, úsek 3 z 3",
             "from": "2026-11-02T07:00:00Z",
